@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+
+      html{
+        font-size:16px;
+      }
+
+      .container{
+        font-size:25px;
+        border:2px solid black;
+        padding:20px;
+        margin:20px;
+      }
+
+      .px-box{
+        font-size:30px;
+        background:rgb(183, 224, 238);
+        padding:10px;
+      }
+
+      .em-box{
+        font-size:2em;
+        background:rgb(163, 251, 163);
+        padding:10px;
+      }
+
+      .rem-box{
+        font-size:2rem;
+        background:rgb(251, 178, 189);
+        padding:10px;
+      }
+
+      .vw-box{
+        width:60vw;
+        background:rgb(250, 182, 57);
+        padding:20px;
+        margin-top:20px;
+      }
+
+      .vh-box{
+        height:25vh;
+        background:rgb(234, 234, 72);
+        margin-top:20px;
+        padding:20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="px-box">
+        30px Text (Fixed Size)
+      </div><br>
+
+      <div class="em-box">
+        2em Text (2 x Parent  = 50px)<br>
+      </div> 
+
+      <div class="rem-box">
+        2rem Text (2 x Root = 32px)
+      </div>
+    </div>
+
+    <div class="vw-box">
+      Width = 60vw
+    </div>
+
+    <div class="vh-box">
+      Height = 25vh
+    </div>
+
+</body>
+</html>

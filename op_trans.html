@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      .box-section{
+        display:flex;
+        justify-content: center;
+        gap:20px;
+        
+      }
+
+      .box1{
+        width:250px;
+        height:150px;
+        background:red;
+        border:2px solid black;
+        padding:20px;
+        margin-bottom:20px;
+      }
+
+      .box2{
+        width:250px;
+        height:150px;
+        background:red;
+        opacity:0.5;
+        border:2px solid black;
+        padding:20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Transparency vs Opacity</h2>
+    <div class="box-section">
+      <div class="box1">
+        This box uses RGBA transparency.
+        Text remains clearly visible.
+      </div>
+
+      <div class="box2">
+        This box uses opacity.
+        Text also becomes transparent.
+      </div>
+    </div>  
+  </body>
+</html>

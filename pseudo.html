@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Action State Pseudo Classes</title>
+
+  <style>
+
+  body{
+    font-family:Arial;
+    padding:40px;
+  }
+
+  .btn{
+    background:green;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    cursor:pointer;
+  }
+
+  .btn:hover{
+    background:black;
+  }
+
+  .btn:active{
+    background:red;
+  }
+
+  input{
+    padding:10px;
+    width:250px;
+    margin-top:20px;
+  }
+
+  input:focus{
+    border:3px solid blue;
+    outline:none;
+  }
+
+  a:link{
+    color:blue;
+  }
+
+  a:visited{
+    color:purple;
+  }
+
+</style>
+</head>
+<body>
+
+  <h2>Pseudo Class Demo</h2>
+
+  <a href="https://google.com">
+  Visit Google
+  </a><br><br>
+
+  <input type="text" placeholder="Click Here"><br><br>
+
+  <button class="btn">
+  Submit
+  </button>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      .container{
+        display:grid;
+        grid-template-columns:80px 80px 80px;
+        gap:10px;
+        width:500px;
+        border:3px solid black;
+        margin:20px 0;
+        padding:10px;
+      }
+
+      .start{
+        justify-content:start;
+      }
+
+      .center{
+        justify-content:center;
+      }
+
+      .end{
+        justify-content:end;
+      }
+
+      .item{
+        background:orange;
+        padding:20px;
+        text-align:center;
+        border:2px solid black;
+      }
+    </style>
+  </head>
+  <body>
+
+    <h3>justify-content:start</h3>
+    <div class="container start">
+      <div class="item">1</div>
+      <div class="item">2</div>
+      <div class="item">3</div>
+    </div>
+
+    <h3>justify-content:center</h3>
+    <div class="container center">
+      <div class="item">1</div>
+      <div class="item">2</div>
+      <div class="item">3</div>
+    </div>
+
+    <h3>justify-content:end</h3>
+    <div class="container end">
+      <div class="item">1</div>
+      <div class="item">2</div>
+      <div class="item">3</div>
+    </div>
+  </body>
+</html>
